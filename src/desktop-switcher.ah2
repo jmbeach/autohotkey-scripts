@@ -129,6 +129,16 @@ OnChangeDesktop(wParam, lParam, msg, hwnd) {
 #8::MoveOrGotoDesktopNumber(7)
 #9::MoveOrGotoDesktopNumber(8)
 #0::MoveOrGotoDesktopNumber(9)
+!1::MoveOrGotoDesktopNumber(0)
+!2::MoveOrGotoDesktopNumber(1)
+!3::MoveOrGotoDesktopNumber(2)
+!4::MoveOrGotoDesktopNumber(3)
+!5::MoveOrGotoDesktopNumber(4)
+!6::MoveOrGotoDesktopNumber(5)
+!7::MoveOrGotoDesktopNumber(6)
+!8::MoveOrGotoDesktopNumber(7)
+!9::MoveOrGotoDesktopNumber(8)
+!0::MoveOrGotoDesktopNumber(9)
 
 
 getForemostWindowIdOnDesktop(n)
