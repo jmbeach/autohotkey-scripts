@@ -47,6 +47,8 @@ This script comes from [VirtualDesktopAccessor](https://github.com/Ciantic/Virtu
 
 Press `Win + <number>` 0 - 9 to switch to that desktop (0 is actually 10 here since it's furthest right on the keyboard. 1 = 1, ..., 9 = 9, 0 = 10).
 
+> 💡 **Tip:** Turn off "Show flashing on taskbar apps" in Windows settings.
+
 ---
 
 ## [Other](./src/other.ah2)
